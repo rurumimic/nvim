@@ -35,4 +35,11 @@ M.nvdash = {
   load_on_startup = true,
 }
 
+M.mason = {
+  pkgs = {
+    "tree-sitter-cli",
+  },
+  skip = {},
+}
+
 return M
