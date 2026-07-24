@@ -19,7 +19,7 @@ local options = {
 
   formatters = {
     codespell = {
-      prepend_args = { "-L", "crate" },
+      prepend_args = { "-I", vim.fn.stdpath("config") .. "/.codespellignore" },
     },
   },
 }
